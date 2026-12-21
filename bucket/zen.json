@@ -1,12 +1,12 @@
 {
-  "version": "1.4.1",
+  "version": "1.4.2",
   "description": "Lightweight cross-platform CLI for Zenvara — single native executable, no runtime deps.",
   "homepage": "https://github.com/zenvara-platform/cli",
   "license": "Proprietary",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/zenvara-platform/cli/releases/download/1.4.1/zen-win-x64.zip",
-      "hash": "70e0f3fe7ad6a71b5edc6d56aebb2f77e82c21e2d1d9d0a274a5fb99050f9670",
+      "url": "https://github.com/zenvara-platform/cli/releases/download/1.4.2/zen-win-x64.zip",
+      "hash": "1138aab8fc799dec3f556d1b06b6719f27f4aa50cd5520c1aaaa265867f2b003",
       "bin": "zen.exe"
     }
   }
